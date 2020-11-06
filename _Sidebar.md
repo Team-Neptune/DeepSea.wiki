@@ -1,7 +1,7 @@
 * [Home](https://github.com/Team-Neptune/DeepSea/wiki)
 * Features
   * [Tesla](https://github.com/Team-Neptune/DeepSea/wiki/Tesla)
-  * FTP
+  * [FTP](https://github.com/Team-Neptune/DeepSea/wiki/FTP)
   * sys-con
   * lan-play
 * Good to know
