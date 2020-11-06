@@ -3,7 +3,7 @@
   * [Tesla](https://github.com/Team-Neptune/DeepSea/wiki/Tesla)
   * [FTP](https://github.com/Team-Neptune/DeepSea/wiki/FTP)
   * [sys-con](https://github.com/Team-Neptune/DeepSea/wiki/sys-con)
-  * lan-play
+  * [lan-play](https://github.com/Team-Neptune/DeepSea/wiki/ldn_mitm)
 * Good to know
   * 90DNS
   * FSS0
