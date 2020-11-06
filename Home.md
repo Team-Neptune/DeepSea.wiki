@@ -3,7 +3,7 @@
 DeepSea is a successor of the well known and beloved AiO package Kosmos by AtlasNX. It aims to be the best All in One bunde for the nintendo switch. The bundle includes the latest and geatest homebrew in the scene, together with a few in-house homebrews that will make your switch the best it can be. Its based on Atmosphére - the go-to custom firmware (CFW) available. 
 
 
-## What can you do with it?
+## What can i do with it?
 
 You name it! Custom themes, online-play, cheats & savegame editing, FTP access, E-Shop & gamecard backups, background music player, webbrowser, overclocking (or underclocking) the console, homebrew games & ports (like GTA3, Half-Life and Doom), using 3rd party controller and the list goes on. The possibilities are endless!
 
