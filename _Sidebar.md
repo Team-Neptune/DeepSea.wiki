@@ -6,4 +6,4 @@
   * [lan-play](https://github.com/Team-Neptune/DeepSea/wiki/ldn_mitm)
 * Good to know
   * [90DNS](https://github.com/Team-Neptune/DeepSea/wiki/90DNS)
-  * FSS0
+  * [FSS0 vs Fusee Primary](https://github.com/Team-Neptune/DeepSea/wiki/FSS0-Hekate)
