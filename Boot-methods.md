@@ -2,13 +2,13 @@ Fusee-Primary vs FSS0/Hekate
 ---
 
 **Boot using fusée-primary**
-This is the primary method of booting atmosphere supported by the developers.
-Example1: You send Atmosphère fusée-primary payload directly to the console in RCM.
-Example2: You send Hekate_CTR payload to the console in RCM, which boots Atmosphère using “payload=fusée-primary” functionality.
+This is the primary method of booting atmosphere supported by the developers.<br/>
+Example1: You send Atmosphère fusée-primary payload directly to the console in RCM.<br/>
+Example2: You send Hekate_CTR payload to the console in RCM, which boots Atmosphère using “payload=fusée-primary” functionality.<br/>
 The scenario in example 2 is the same way of launching Atmosphère as in Example1, except it's chain-loaded by Hekate.
 
 **Using Hekate to boot fusée-secondary**
-Hekate can boot Atmosphère by extracting Atmosphere modules directly from fusée-secondary.bin, which can then be loaded or replaced independently.
+Hekate can boot Atmosphère by extracting Atmosphere modules directly from fusée-secondary.bin, which can then be loaded or replaced independently.<br/>
 Example3: You send Hekate_CTR payload to the console in RCM, which boots Atmosphère using “fss0=fusée-secondary” functionality.
 
 ---
