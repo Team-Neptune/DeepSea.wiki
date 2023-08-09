@@ -12,4 +12,10 @@ Please check the other pages in the right sidebar to learn what features are inc
 
 ## How do I install it?
 
-After [hacking your switch](https://switch.homebrew.guide/) and [enabling emunand](https://switch.homebrew.guide/emummc/emummc.html), grab the [latest DeepSea release](https://github.com/Team-Neptune/DeepSea/releases/latest) and extract the files on your sdcard. Send the Hekate payload and choose to boot to CFW.
+After [hacking your switch](https://switch.homebrew.guide/):
+
+- Remove all files and folders from your SDCard **except** `Nintendo` & `Emunand` (if they exist)
+- Extract any release zip of DeepSea to your SDCard
+- Push the included Hekate payload to your switch
+- Optional: [Create an Emunand](https://switch.homebrew.guide/emummc/emummc.html)
+- Boot CFW Sysnand or CFW Emunand 
